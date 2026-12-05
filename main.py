@@ -16,7 +16,7 @@ TEXT = (
     "you open already remembers one thing about you.\n"
     "Core loop: Clock in, slit the first envelope, read its one-line plea, "
     "then slide it under Return, Burn, or Deliver before the candle burns down.\n"
-    "Why replay: Each night draws 12 fresh letters from a 200-letter deck, "
+    "Why replay: Each night draws 12 unseen letters from a 200-letter deck, "
     "and one letter per run is addressed to you, changing which door is safe.\n"
 )
 
